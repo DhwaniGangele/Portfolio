@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhwani Gangele | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <nav>
+    <div class="logo">Dhwani Gangele</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="hero">
+  <!-- <img src="your-photo.jpg" alt="Dhwani Gangele" class="hero-img"> -->
+  <h1>Dhwani Gangele</h1>
+  <p>Aspiring IT Professional | Full-Stack Developer | Passionate About Data Analysis</p>
+  <div class="hero-buttons">
+    <a href="#projects" class="btn">View Projects</a>
+    <a href="Resume_Main.pdf" class="btn" download>Download Resume</a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>Versatile Full Stack Developer and Data Analyst with 3+ years of experience, strong technical foundation in backend systems, data modeling, and dashboard development. Skilled in SQL, Python, JavaScript, and visualization tools like Power BI and Tableau. Completed IT Solutions at Humber College with a keen interest in applying data-driven solutions to real-world business problems. Eager to contribute in full-time roles across software development or analytics.</p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">SQL</div>
+    <div class="skill-card">Python</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">PHP</div>
+    <div class="skill-card">Node.js</div>
+    <div class="skill-card">React</div>
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">Power BI</div>
+    <div class="skill-card">Tableau</div>
+    <div class="skill-card">Excel</div>
+    <div class="skill-card">WordPress</div>
+    <div class="skill-card">REST APIs</div>
+    <div class="skill-card">MySQL</div>
+    <div class="skill-card">SQL Server</div>
+    <div class="skill-card">Analytical Thinking</div>
+    <div class="skill-card">Communication</div>
+    <div class="skill-card">Adaptability</div>
+  </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="carousel-container">
+    <button class="arrow left" onclick="scrollLeft('experience-carousel')">&#10094;</button>
+    <div class="experience-grid" id="experience-carousel">
+      <!-- All experience cards from resume -->
+      <div class="experience-card" onclick="openExpModal('exp1')">
+        <h3>Full Stack Developer – Gokkadal Technologies</h3>
+        <span>May 2025 – Sept 2025</span>
+        <ul>
+          <li>Developed full-stack fintech web application using React, Node.js, Express.js & MongoDB.</li>
+          <li>Implemented secure user authentication and role-based access control with JWT.</li>
+          <li>Designed responsive UI using HTML, CSS & JavaScript.</li>
+          <li>Performed database modeling, CRUD operations, and integrated RESTful APIs.</li>
+          <li>Collaborated in Agile team environment; managed version control with Git/GitHub.</li>
+        </ul>
+      </div>
+      <div class="experience-card" onclick="openExpModal('exp2')">
+        <h3>Full Stack Developer – Sanfinity Creative Solutions</h3>
+        <span>Jan 2023 – Sept 2023</span>
+        <ul>
+          <li>Developed dynamic web applications with PHP & MySQL backend.</li>
+          <li>Built RESTful APIs and implemented authentication modules.</li>
+          <li>Optimized backend performance & improved MVC architecture.</li>
+          <li>Collaborated with frontend teams and deployed applications to production.</li>
+        </ul>
+      </div>
+      <div class="experience-card" onclick="openExpModal('exp3')">
+        <h3>PHP Developer Intern – Devloops</h3>
+        <span>Jan 2020 – Mar 2021</span>
+        <ul>
+          <li>Designed backend logic using PHP & MySQL.</li>
+          <li>Created user authentication, CRUD operations, and form handling.</li>
+          <li>Assisted frontend development with HTML, CSS & JavaScript.</li>
+          <li>Conducted debugging & code optimization.</li>
+        </ul>
+      </div>
+      <div class="experience-card" onclick="openExpModal('exp4')">
+        <h3>Android Developer Intern – BrainyBeam Technologies</h3>
+        <span>Jun 2019 – Dec 2019</span>
+        <ul>
+          <li>Built Grocery Shopping App using Java & Android Studio.</li>
+          <li>Designed UI layouts and navigation flows.</li>
+          <li>Integrated backend services and tested app on real devices.</li>
+          <li>Enhanced app security with Firebase authentication & real-time database.</li>
+        </ul>
+      </div>
+      <div class="experience-card" onclick="openExpModal('exp5')">
+        <h3>WordPress Developer Intern – DevLoops</h3>
+        <span>May 2021</span>
+        <ul>
+          <li>Developed responsive medical services website using WordPress.</li>
+          <li>Assisted content updates, SEO optimization, and page layout customization.</li>
+          <li>Improved UI design & ensured cross-browser compatibility.</li>
+        </ul>
+      </div>
+      <div class="experience-card" onclick="openExpModal('exp6')">
+        <h3>Full-Stack Developer Intern – .NETXPERT</h3>
+        <span>Jul 2018 – Aug 2019</span>
+        <ul>
+          <li>Developed Student Management System using ASP.NET MVC 4, C# & SQL Server.</li>
+          <li>Participated in all phases of SDLC: requirements, coding, testing, deployment.</li>
+          <li>Created responsive UI designs & robust backend logic.</li>
+          <li>Performed unit testing, bug fixes, and maintained database integrity.</li>
+        </ul>
+      </div>
+    </div>
+    <button class="arrow right" onclick="scrollRight('experience-carousel')">&#10095;</button>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="carousel-container">
+    <button class="arrow left" onclick="scrollLeft('projects-carousel')">&#10094;</button>
+    <div class="projects-grid" id="projects-carousel">
+      <div class="project-card" onclick="openProjectModal('project1')">
+        <img src="project1.jpg" alt="">
+        <h3>FinSmart Analytics</h3>
+        <p>Big Data analysis project with R and dplyr. Explored fintech user data and visualized trends.</p>
+      </div>
+      <div class="project-card" onclick="openProjectModal('project2')">
+        <img src="project2.jpg" alt="">
+        <h3>Digital Campus Management System</h3>
+        <p>Backend system for managing student records using SQL Server & PHP.</p>
+      </div>
+      <div class="project-card" onclick="openProjectModal('project3')">
+        <img src="project3.jpg" alt="">
+        <h3>Expense Tracking App</h3>
+        <p>React & Node.js app with MySQL backend and Power BI visualizations.</p>
+      </div>
+    </div>
+    <button class="arrow right" onclick="scrollRight('projects-carousel')">&#10095;</button>
+  </div>
+</section>
+
+<!-- Education Section -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="education-grid">
+    <div class="edu-card">
+      <h3>Post Graduate Certificate in IT Solutions</h3>
+      <p>Humber College, Toronto, ON | 2024 – 2025</p>
+    </div>
+    <div class="edu-card">
+      <h3>Bachelor of Technology, Computer Engineering</h3>
+      <p>Neotech Institute of Technology, India | 2019 – 2022</p>
+    </div>
+    <div class="edu-card">
+      <h3>Diploma in Computer Engineering</h3>
+      <p>Parul Polytechnic Institute, India | 2016 – 2019</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Contact: <a href="mailto:dhwani.gangele37@gmail.com">dhwani.gangele37@gmail.com</a> | 
+  Phone: <a href="tel:+16472818583">+1 647-281-8583</a> | 
+  LinkedIn: <a href="https://www.linkedin.com/in/dhwanigangele003/" target="_blank">linkedin.com/in/dhwanigangele003</a> | 
+  GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+  <p>&copy; 2025 Dhwani Gangele. All rights reserved.</p>
+</footer>
+
+<!-- Modals -->
+<div id="expModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeExpModal()">&times;</span>
+    <div id="exp-details"></div>
+  </div>
+</div>
+
+<div id="projectModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeProjectModal()">&times;</span>
+    <div id="project-details"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
